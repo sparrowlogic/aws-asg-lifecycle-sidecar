@@ -1,4 +1,4 @@
-FROM maven:3-amazoncorretto-25 AS build
+FROM maven:3-amazoncorretto-27 AS build
 WORKDIR /app
 COPY pom.xml .
 COPY src src
